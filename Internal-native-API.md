@@ -46,7 +46,7 @@ Initializes the `MIDIAccess` singleton and asynchronously returns its data field
 @ReactMethod public void MIDIAccess_get_data(Promise promise)
 ```
 
-Asynchronously returns the `MIDIAccess` singleton's data fields as a `WritableMap` to the JS thread, where it is expected they will be merged into the existing object instance
+Asynchronously returns the `MIDIAccess` singleton's data fields as a `WritableMap` to the JS thread, where it is expected they will be merged into the existing object instance.
 
 ### MIDIAccess_setOnStateChange()
 
