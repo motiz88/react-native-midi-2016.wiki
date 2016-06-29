@@ -1,6 +1,6 @@
 # Internal native API
 
-This native interface expresses the Web MIDI API surface on top of React Native's JavaS bridge machinery.
+This native interface expresses the Web MIDI API surface on top of React Native's JavaScript bridge machinery.
 It is then consumed by JavaScript code which implements the actual Web MIDI API.
 
 ### EVENT_MIDIACCESS_ONSTATECHANGE
